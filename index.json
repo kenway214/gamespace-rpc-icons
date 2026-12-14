@@ -1,432 +1,432 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T15:20:00.610Z",
+  "updated": "2026-12-14T20:53:34.263Z",
   "games": {
     "com.HoYoverse.Nap": {
       "name": "Zenless Zone Zero",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.HoYoverse.Nap-3194bac1.png",
       "source": "https://play.google.com/store/apps/details?id=com.HoYoverse.Nap&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:36.662Z"
+      "updated": "2026-12-14T20:52:25.997Z"
     },
     "com.HoYoverse.hkrpgoversea": {
       "name": "Honkai: Star Rail",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.HoYoverse.hkrpgoversea-5ab67143.png",
       "source": "https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:36.427Z"
+      "updated": "2026-12-14T20:52:25.526Z"
     },
     "com.Slack": {
       "name": "Slack",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.Slack-1f4326c2.png",
       "source": "https://play.google.com/store/apps/details?id=com.Slack&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:52.916Z"
+      "updated": "2026-12-14T20:53:14.424Z"
     },
     "com.Sunborn.SnqxExilium.Glo": {
       "name": "GIRLS' FRONTLINE 2: EXILIUM",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.Sunborn.SnqxExilium.Glo-c843dc51.png",
       "source": "https://play.google.com/store/apps/details?id=com.Sunborn.SnqxExilium.Glo&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:47.287Z"
+      "updated": "2026-12-14T20:52:47.487Z"
     },
     "com.YoStarEN.Arknights": {
       "name": "Arknights",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.YoStarEN.Arknights-951fc393.png",
       "source": "https://play.google.com/store/apps/details?id=com.YoStarEN.Arknights&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:42.209Z"
+      "updated": "2026-12-14T20:52:39.244Z"
     },
     "com.activision.callofduty.shooter": {
       "name": "Call of Duty®: Mobile",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.activision.callofduty.shooter-0ca0c1e7.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:37.737Z"
+      "updated": "2026-12-14T20:52:31.261Z"
     },
     "com.adobe.reader": {
       "name": "Acrobat Reader: PDF Converter",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.adobe.reader-0ef1f496.png",
       "source": "https://play.google.com/store/apps/details?id=com.adobe.reader&hl=en&gl=US",
-      "updated": "2026-12-07T15:20:00.449Z"
+      "updated": "2026-12-14T20:53:34.079Z"
     },
     "com.airbnb.android": {
       "name": "Airbnb",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.airbnb.android-4cef3004.png",
       "source": "https://play.google.com/store/apps/details?id=com.airbnb.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:58.377Z"
+      "updated": "2026-12-14T20:53:32.227Z"
     },
     "com.alibaba.aliexpresshd": {
       "name": "AliExpress - Shopping App",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.alibaba.aliexpresshd-22b8b57d.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:57.009Z"
+      "updated": "2026-12-14T20:53:30.447Z"
     },
     "com.amazon.avod.thirdpartyclient": {
       "name": "Prime Video",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.amazon.avod.thirdpartyclient-a1342a92.png",
       "source": "https://play.google.com/store/apps/details?id=com.amazon.avod.thirdpartyclient&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:50.767Z"
+      "updated": "2026-12-14T20:53:04.332Z"
     },
     "com.amazon.mShop.android.shopping": {
       "name": "Amazon Shopping",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.amazon.mShop.android.shopping-83e2070d.png",
       "source": "https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:57.751Z"
+      "updated": "2026-12-14T20:53:31.553Z"
     },
     "com.amazon.mp3": {
       "name": "Amazon Music: Songs & Podcasts",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.amazon.mp3-a58043d5.png",
       "source": "https://play.google.com/store/apps/details?id=com.amazon.mp3&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:54.715Z"
+      "updated": "2026-12-14T20:53:23.970Z"
     },
     "com.android.chrome": {
       "name": "Google Chrome",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.android.chrome-02390802.png",
       "source": "https://play.google.com/store/apps/details?id=com.android.chrome&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:54.080Z"
+      "updated": "2026-12-14T20:53:23.275Z"
     },
     "com.aniplex.fategrandorder.en": {
       "name": "Fate/Grand Order (English)",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.aniplex.fategrandorder.en-1b281c81.png",
       "source": "https://play.google.com/store/apps/details?id=com.aniplex.fategrandorder.en&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:46.991Z"
+      "updated": "2026-12-14T20:52:47.016Z"
     },
     "com.apple.android.music": {
       "name": "Apple Music",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.apple.android.music-5a4c4e96.png",
       "source": "https://play.google.com/store/apps/details?id=com.apple.android.music&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:55.241Z"
+      "updated": "2026-12-14T20:53:24.481Z"
     },
     "com.axlebolt.standoff2": {
       "name": "Standoff 2",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.axlebolt.standoff2-d166e3bb.png",
       "source": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:40.467Z"
+      "updated": "2026-12-14T20:52:36.579Z"
     },
     "com.bandainamcoent.dblegends_ww": {
       "name": "DRAGON BALL LEGENDS",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.bandainamcoent.dblegends_ww-0e1009a9.png",
       "source": "https://play.google.com/store/apps/details?id=com.bandainamcoent.dblegends_ww&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:46.576Z"
+      "updated": "2026-12-14T20:52:46.372Z"
     },
     "com.bluepoch.m.en.reverse1999": {
       "name": "Reverse: 1999",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.bluepoch.m.en.reverse1999-5f63d38e.png",
       "source": "https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:42.390Z"
+      "updated": "2026-12-14T20:52:39.676Z"
     },
     "com.booking": {
       "name": "Booking.com: Hotels & Travel",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.booking-4fc662d9.png",
       "source": "https://play.google.com/store/apps/details?id=com.booking&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:58.500Z"
+      "updated": "2026-12-14T20:53:32.365Z"
     },
     "com.box.android": {
       "name": "Box",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.box.android-ee7dddd1.png",
       "source": "https://play.google.com/store/apps/details?id=com.box.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:59.300Z"
+      "updated": "2026-12-14T20:53:33.085Z"
     },
     "com.brave.browser": {
       "name": "Brave Private Web Browser, VPN",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.brave.browser-5a5c2836.png",
       "source": "https://play.google.com/store/apps/details?id=com.brave.browser&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:54.439Z"
+      "updated": "2026-12-14T20:53:23.624Z"
     },
     "com.discord": {
       "name": "Discord - Talk, Play, Hang Out",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.discord-3479d5ac.png",
       "source": "https://play.google.com/store/apps/details?id=com.discord&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:49.252Z"
+      "updated": "2026-12-14T20:52:55.864Z"
     },
     "com.disney.disneyplus": {
       "name": "Disney+",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.disney.disneyplus-e4050d28.png",
       "source": "https://play.google.com/store/apps/details?id=com.disney.disneyplus&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:50.922Z"
+      "updated": "2026-12-14T20:53:04.578Z"
     },
     "com.dreamgames.royalmatch": {
       "name": "Royal Match",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.dreamgames.royalmatch-d42ef8f5.png",
       "source": "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:45.165Z"
+      "updated": "2026-12-14T20:52:42.946Z"
     },
     "com.dropbox.android": {
       "name": "Dropbox: Secure Cloud Storage",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.dropbox.android-56875afa.png",
       "source": "https://play.google.com/store/apps/details?id=com.dropbox.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:59.100Z"
+      "updated": "2026-12-14T20:53:32.912Z"
     },
     "com.dts.freefiremax": {
       "name": "Free Fire MAX: Storm Arena",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.dts.freefiremax-ea0807f0.png",
       "source": "https://play.google.com/store/apps/details?id=com.dts.freefiremax&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:38.335Z"
+      "updated": "2026-12-14T20:52:32.392Z"
     },
     "com.dts.freefireth": {
       "name": "Free Fire: Storm Arena",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.dts.freefireth-549ccfab.png",
       "source": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:38.198Z"
+      "updated": "2026-12-14T20:52:32.178Z"
     },
     "com.duolingo": {
       "name": "Duolingo: Learn Languages",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.duolingo-8beb6e25.png",
       "source": "https://play.google.com/store/apps/details?id=com.duolingo&hl=en&gl=US",
-      "updated": "2026-12-07T15:20:00.610Z"
+      "updated": "2026-12-14T20:53:34.263Z"
     },
     "com.ea.game.pvz2_row": {
       "name": "Plants vs Zombies™ 2",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.ea.game.pvz2_row-55dc14a2.png",
       "source": "https://play.google.com/store/apps/details?id=com.ea.game.pvz2_row&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:45.502Z"
+      "updated": "2026-12-14T20:52:43.440Z"
     },
     "com.ea.gp.fifamobile": {
       "name": "EA SPORTS FC Soccer Mobile 27",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.ea.gp.fifamobile-ec4a0003.png",
       "source": "https://play.google.com/store/apps/details?id=com.ea.gp.fifamobile&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:40.256Z"
+      "updated": "2026-12-14T20:52:36.043Z"
     },
     "com.ebay.mobile": {
       "name": "eBay online shopping & selling",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.ebay.mobile-2e50731e.png",
       "source": "https://play.google.com/store/apps/details?id=com.ebay.mobile&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:57.906Z"
+      "updated": "2026-12-14T20:53:31.698Z"
     },
     "com.evernote": {
       "name": "Evernote - Note Organizer",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.evernote-21cdc713.png",
       "source": "https://play.google.com/store/apps/details?id=com.evernote&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:59.502Z"
+      "updated": "2026-12-14T20:53:33.232Z"
     },
     "com.expedia.bookings": {
       "name": "Expedia: Hotels, Flights, Cars",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.expedia.bookings-9e4e0fbc.png",
       "source": "https://play.google.com/store/apps/details?id=com.expedia.bookings&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:58.653Z"
+      "updated": "2026-12-14T20:53:32.527Z"
     },
     "com.facebook.katana": {
       "name": "Facebook",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.facebook.katana-732a151d.png",
       "source": "https://play.google.com/store/apps/details?id=com.facebook.katana&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:49.684Z"
+      "updated": "2026-12-14T20:52:56.395Z"
     },
     "com.facebook.orca": {
       "name": "Messenger",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.facebook.orca-3b58886d.png",
       "source": "https://play.google.com/store/apps/details?id=com.facebook.orca&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:49.855Z"
+      "updated": "2026-12-14T20:52:56.551Z"
     },
     "com.gameloft.android.ANMP.GloftA8HM": {
       "name": "Asphalt 8 - Car Racing Game",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.gameloft.android.ANMP.GloftA8HM-0b52cec3.png",
       "source": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA8HM&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:46.390Z"
+      "updated": "2026-12-14T20:52:44.392Z"
     },
     "com.gameloft.android.ANMP.GloftA9HM": {
       "name": "Asphalt Legends - Racing Game",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.gameloft.android.ANMP.GloftA9HM-b89b6c59.png",
       "source": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:39.761Z"
+      "updated": "2026-12-14T20:52:35.230Z"
     },
     "com.garena.game.codm": {
       "name": "Call of Duty®: Mobile - Garena",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.garena.game.codm-3310547d.png",
       "source": "https://play.google.com/store/apps/details?id=com.garena.game.codm&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:37.879Z"
+      "updated": "2026-12-14T20:52:31.547Z"
     },
     "com.github.android": {
       "name": "GitHub",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.github.android-ecbb1b13.png",
       "source": "https://play.google.com/store/apps/details?id=com.github.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:56.544Z"
+      "updated": "2026-12-14T20:53:29.077Z"
     },
     "com.google.android.apps.bard": {
       "name": "Google Gemini",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.apps.bard-a666127d.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:56.396Z"
+      "updated": "2026-12-14T20:53:28.885Z"
     },
     "com.google.android.apps.docs": {
       "name": "Google Drive",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.apps.docs-b268c129.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:52.522Z"
+      "updated": "2026-12-14T20:53:13.907Z"
     },
     "com.google.android.apps.maps": {
       "name": "Google Maps",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.apps.maps-c1a084bd.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:51.561Z"
+      "updated": "2026-12-14T20:53:05.338Z"
     },
     "com.google.android.apps.messaging": {
       "name": "Google Messages",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.apps.messaging-6b79a45e.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.messaging&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:53.948Z"
+      "updated": "2026-12-14T20:53:23.144Z"
     },
     "com.google.android.apps.photos": {
       "name": "Google Photos",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.apps.photos-4f058e4c.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.photos&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:51.245Z"
+      "updated": "2026-12-14T20:53:05.006Z"
     },
     "com.google.android.apps.tachyon": {
       "name": "Google Meet",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.apps.tachyon-33496d9d.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:58.807Z"
+      "updated": "2026-12-14T20:53:32.678Z"
     },
     "com.google.android.apps.tasks": {
       "name": "Google Tasks",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.apps.tasks-b94d6c86.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.tasks&hl=en&gl=US",
-      "updated": "2026-12-07T15:20:00.305Z"
+      "updated": "2026-12-14T20:53:33.900Z"
     },
     "com.google.android.apps.youtube.music": {
       "name": "YouTube Music",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.apps.youtube.music-a594fd74.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:48.942Z"
+      "updated": "2026-12-14T20:52:55.578Z"
     },
     "com.google.android.calendar": {
       "name": "Google Calendar",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.calendar-db189507.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:51.881Z"
+      "updated": "2026-12-14T20:53:12.606Z"
     },
     "com.google.android.gm": {
       "name": "Gmail",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.gm-dc763cd3.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:51.416Z"
+      "updated": "2026-12-14T20:53:05.160Z"
     },
     "com.google.android.keep": {
       "name": "Google Keep - Notes and lists",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.keep-746a8494.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:52.228Z"
+      "updated": "2026-12-14T20:53:12.790Z"
     },
     "com.google.android.videos": {
       "name": "Google TV",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.videos-3f5a34e1.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.videos&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:55.413Z"
+      "updated": "2026-12-14T20:53:27.748Z"
     },
     "com.google.android.youtube": {
       "name": "YouTube",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.google.android.youtube-03f10559.png",
       "source": "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:48.811Z"
+      "updated": "2026-12-14T20:52:55.420Z"
     },
     "com.grabtaxi.passenger": {
       "name": "Grab - Taxi & Food Delivery",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.grabtaxi.passenger-c8362839.png",
       "source": "https://play.google.com/store/apps/details?id=com.grabtaxi.passenger&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:58.228Z"
+      "updated": "2026-12-14T20:53:32.029Z"
     },
     "com.innersloth.spacemafia": {
       "name": "Among Us",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.innersloth.spacemafia-015d1cec.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.innersloth.spacemafia&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:39.270Z"
+      "updated": "2026-12-14T20:52:34.558Z"
     },
     "com.instagram.android": {
       "name": "Instagram",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.instagram.android-9061a0ab.png",
       "source": "https://play.google.com/store/apps/details?id=com.instagram.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:49.543Z"
+      "updated": "2026-12-14T20:52:56.225Z"
     },
     "com.instagram.barcelona": {
       "name": "Threads",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.instagram.barcelona-ab2f113c.png",
       "source": "https://play.google.com/store/apps/details?id=com.instagram.barcelona&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:55.677Z"
+      "updated": "2026-12-14T20:53:28.018Z"
     },
     "com.kiloo.subwaysurf": {
       "name": "Subway Surfers",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.kiloo.subwaysurf-f13ffcc7.png",
       "source": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:41.661Z"
+      "updated": "2026-12-14T20:52:38.366Z"
     },
     "com.king.candycrushsaga": {
       "name": "Candy Crush Saga",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.king.candycrushsaga-3d982f28.png",
       "source": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:41.807Z"
+      "updated": "2026-12-14T20:52:38.623Z"
     },
     "com.kitkagames.fallbuddies": {
       "name": "Stumble Guys",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.kitkagames.fallbuddies-394ef6ef.png",
       "source": "https://play.google.com/store/apps/details?id=com.kitkagames.fallbuddies&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:41.516Z"
+      "updated": "2026-12-14T20:52:38.164Z"
     },
     "com.kurogame.gplay.punishing.grayraven.en": {
       "name": "Punishing: Gray Raven",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.kurogame.gplay.punishing.grayraven.en-239ddf93.png",
       "source": "https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:42.818Z"
+      "updated": "2026-12-14T20:52:40.278Z"
     },
     "com.kurogame.wutheringwaves.global": {
       "name": "Wuthering Waves",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.kurogame.wutheringwaves.global-b6fb8bfe.png",
       "source": "https://play.google.com/store/apps/details?id=com.kurogame.wutheringwaves.global&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:42.570Z"
+      "updated": "2026-12-14T20:52:40.080Z"
     },
     "com.lazada.android": {
       "name": "Lazada 12.12 Sale",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.lazada.android-45b48660.png",
       "source": "https://play.google.com/store/apps/details?id=com.lazada.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:57.598Z"
+      "updated": "2026-12-14T20:53:31.272Z"
     },
     "com.levelinfinite.sgameGlobal": {
       "name": "Honor of Kings",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.levelinfinite.sgameGlobal-1bc013eb.png",
       "source": "https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:38.656Z"
+      "updated": "2026-12-14T20:52:33.702Z"
     },
     "com.linkedin.android": {
       "name": "LinkedIn: Community & Network",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.linkedin.android-e1948210.png",
       "source": "https://play.google.com/store/apps/details?id=com.linkedin.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:53.314Z"
+      "updated": "2026-12-14T20:53:19.259Z"
     },
     "com.medium.reader": {
       "name": "Medium: Read & Write Stories",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.medium.reader-9a3cf0ca.png",
       "source": "https://play.google.com/store/apps/details?id=com.medium.reader&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:56.681Z"
+      "updated": "2026-12-14T20:53:29.479Z"
     },
     "com.miHoYo.GenshinImpact": {
       "name": "Genshin Impact",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.miHoYo.GenshinImpact-1c59adb8.png",
       "source": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:36.272Z"
+      "updated": "2026-12-14T20:52:25.295Z"
     },
     "com.miHoYo.bh3": {
       "name": "Honkai Impact 3rd",
       "icon": "https://cdn.discordapp.com/app-icons/1124351937098301590/eb88c509a5ab7dc61085e95df1716a99.webp?size=512",
       "source": "discord",
-      "updated": "2026-12-07T15:19:36.662Z"
+      "updated": "2026-12-14T20:52:25.997Z"
     },
     "com.microsoft.emmx": {
       "name": "Microsoft Edge",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.microsoft.emmx-39e271d4.png",
       "source": "https://play.google.com/store/apps/details?id=com.microsoft.emmx&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:54.576Z"
+      "updated": "2026-12-14T20:53:23.770Z"
     },
     "com.microsoft.office.outlook": {
       "name": "Microsoft Outlook",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.microsoft.office.outlook-b42cfa85.png",
       "source": "https://play.google.com/store/apps/details?id=com.microsoft.office.outlook&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:53.174Z"
+      "updated": "2026-12-14T20:53:18.980Z"
     },
     "com.microsoft.teams": {
       "name": "Microsoft Teams",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.microsoft.teams-c600ae2f.png",
       "source": "https://play.google.com/store/apps/details?id=com.microsoft.teams&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:52.774Z"
+      "updated": "2026-12-14T20:53:14.299Z"
     },
     "com.miniclip.eightballpool": {
       "name": "8 Ball Pool",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.miniclip.eightballpool-fb43c20a.png",
       "source": "https://play.google.com/store/apps/details?id=com.miniclip.eightballpool&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:42.002Z"
+      "updated": "2026-12-14T20:52:38.863Z"
     },
     "com.mobile.legends": {
       "name": "Mobile Legends: Bang Bang",
@@ -438,307 +438,307 @@
       "name": "Minecraft: Dream it, Build it!",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.mojang.minecraftpe-76912545.png",
       "source": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:39.487Z"
+      "updated": "2026-12-14T20:52:34.786Z"
     },
     "com.netease.idv.googleplay": {
       "name": "Identity V",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.netease.idv.googleplay-c956c71f.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.netease.idv.googleplay&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:40.775Z"
+      "updated": "2026-12-14T20:52:37.026Z"
     },
     "com.netease.mrzhna": {
       "name": "LifeAfter",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.netease.mrzhna-906e064d.png",
       "source": "https://play.google.com/store/apps/details?id=com.netease.mrzhna&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:41.058Z"
+      "updated": "2026-12-14T20:52:37.247Z"
     },
     "com.netflix.mediaclient": {
       "name": "Netflix",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.netflix.mediaclient-e07a41e8.png",
       "source": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:50.624Z"
+      "updated": "2026-12-14T20:53:04.156Z"
     },
     "com.nexon.bluearchive": {
-      "name": "Blue Archive-Free Fest Choice",
-      "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.nexon.bluearchive-948d7d0e.png",
+      "name": "Blue Archive",
+      "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.nexon.bluearchive-8c7bb59e.png",
       "source": "https://play.google.com/store/apps/details?id=com.nexon.bluearchive&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:46.842Z"
+      "updated": "2026-12-14T20:52:46.781Z"
     },
     "com.nianticlabs.pokemongo": {
       "name": "Pokémon GO",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.nianticlabs.pokemongo-327fa359.png",
       "source": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:39.909Z"
+      "updated": "2026-12-14T20:52:35.565Z"
     },
     "com.openai.chatgpt": {
       "name": "ChatGPT",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.openai.chatgpt-4e2fd1df.png",
       "source": "https://play.google.com/store/apps/details?id=com.openai.chatgpt&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:56.251Z"
+      "updated": "2026-12-14T20:53:28.715Z"
     },
     "com.pinterest": {
       "name": "Pinterest",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.pinterest-94781650.png",
       "source": "https://play.google.com/store/apps/details?id=com.pinterest&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:53.436Z"
+      "updated": "2026-12-14T20:53:19.436Z"
     },
     "com.playrix.gardenscapes": {
       "name": "Gardenscapes",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.playrix.gardenscapes-4f9887e3.png",
       "source": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:45.027Z"
+      "updated": "2026-12-14T20:52:42.710Z"
     },
     "com.playrix.homescapes": {
       "name": "Homescapes",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.playrix.homescapes-e6b0f3af.png",
       "source": "https://play.google.com/store/apps/details?id=com.playrix.homescapes&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:44.852Z"
+      "updated": "2026-12-14T20:52:42.521Z"
     },
     "com.proximabeta.mf.uamo": {
       "name": "Arena Breakout: Realistic FPS",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.proximabeta.mf.uamo-db32ebcb.png",
       "source": "https://play.google.com/store/apps/details?id=com.proximabeta.mf.uamo&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:47.429Z"
+      "updated": "2026-12-14T20:52:47.938Z"
     },
     "com.pubg.krmobile": {
       "name": "PUBG Mobile",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.pubg.krmobile-d30f7adc.png",
       "source": "https://play.google.com/store/apps/details?id=com.pubg.krmobile&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:37.464Z"
+      "updated": "2026-12-14T20:52:27.140Z"
     },
     "com.pubg.newstate": {
       "name": "NEW STATE : NEW ERA OF BR",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.pubg.newstate-3dae2187.png",
       "source": "https://play.google.com/store/apps/details?id=com.pubg.newstate&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:43.101Z"
+      "updated": "2026-12-14T20:52:40.682Z"
     },
     "com.quora.android": {
       "name": "Quora: the knowledge platform",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.quora.android-cf0c42ec.png",
       "source": "https://play.google.com/store/apps/details?id=com.quora.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:56.874Z"
+      "updated": "2026-12-14T20:53:30.203Z"
     },
     "com.reddit.frontpage": {
       "name": "Reddit",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.reddit.frontpage-be305f3f.png",
       "source": "https://play.google.com/store/apps/details?id=com.reddit.frontpage&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:50.483Z"
+      "updated": "2026-12-14T20:53:03.967Z"
     },
     "com.rekoo.pubgm": {
       "name": "PUBG MOBILE：絕地求生M",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.rekoo.pubgm-e2e39be3.png",
       "source": "https://play.google.com/store/apps/details?id=com.rekoo.pubgm&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:37.211Z"
+      "updated": "2026-12-14T20:52:26.632Z"
     },
     "com.riotgames.league.wildrift": {
       "name": "League of Legends: Wild Rift",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.riotgames.league.wildrift-31bd572a.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrift&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:38.493Z"
+      "updated": "2026-12-14T20:52:33.486Z"
     },
     "com.riotgames.league.wildrifttw": {
       "name": "《英雄聯盟：激鬥峽谷》",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.riotgames.league.wildrifttw-31bd572a.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrifttw&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:43.721Z"
+      "updated": "2026-12-14T20:52:41.292Z"
     },
     "com.riotgames.league.wildriftvn": {
       "name": "LMHT: Tốc Chiến",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.riotgames.league.wildriftvn-75a1f015.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildriftvn&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:44.143Z"
+      "updated": "2026-12-14T20:52:41.672Z"
     },
     "com.roblox.client": {
       "name": "Roblox",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.roblox.client-9b7f4ba0.png",
       "source": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:39.598Z"
+      "updated": "2026-12-14T20:52:34.976Z"
     },
     "com.rockstargames.gtasa": {
       "name": "Grand Theft Auto: San Andreas",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.rockstargames.gtasa-5c563de8.png",
       "source": "https://play.google.com/store/apps/details?id=com.rockstargames.gtasa&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:45.651Z"
+      "updated": "2026-12-14T20:52:43.593Z"
     },
     "com.rockstargames.gtavc": {
       "name": "Grand Theft Auto: Vice City",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.rockstargames.gtavc-b43251f4.png",
       "source": "https://play.google.com/store/apps/details?id=com.rockstargames.gtavc&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:45.883Z"
+      "updated": "2026-12-14T20:52:43.769Z"
     },
     "com.scopely.monopolygo": {
       "name": "MONOPOLY GO!",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.scopely.monopolygo-6157c59a.png",
       "source": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:45.302Z"
+      "updated": "2026-12-14T20:52:43.152Z"
     },
     "com.shopee.sg": {
       "name": "Shopee 12.12 Birthday Sale",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.shopee.sg-e0867b5f.png",
       "source": "https://play.google.com/store/apps/details?id=com.shopee.sg&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:57.295Z"
+      "updated": "2026-12-14T20:53:30.960Z"
     },
     "com.snapchat.android": {
       "name": "Snapchat",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.snapchat.android-56a62e7b.png",
       "source": "https://play.google.com/store/apps/details?id=com.snapchat.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:50.351Z"
+      "updated": "2026-12-14T20:53:03.785Z"
     },
     "com.soundcloud.android": {
       "name": "SoundCloud: Discover Music",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.soundcloud.android-9f719d7a.png",
       "source": "https://play.google.com/store/apps/details?id=com.soundcloud.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:54.977Z"
+      "updated": "2026-12-14T20:53:24.159Z"
     },
     "com.spotify.music": {
       "name": "Spotify: Music and Podcasts",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.spotify.music-07d50e3c.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.spotify.music&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:49.093Z"
+      "updated": "2026-12-14T20:52:55.720Z"
     },
     "com.supercell.boombeach": {
       "name": "Boom Beach: War Strategy Game",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.supercell.boombeach-e7b6a1b5.png",
       "source": "https://play.google.com/store/apps/details?id=com.supercell.boombeach&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:44.728Z"
+      "updated": "2026-12-14T20:52:42.211Z"
     },
     "com.supercell.brawlstars": {
       "name": "Brawl Stars",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.supercell.brawlstars-47cfecbb.png",
       "source": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:39.130Z"
+      "updated": "2026-12-14T20:52:34.417Z"
     },
     "com.supercell.clashofclans": {
       "name": "Clash of Clans",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.supercell.clashofclans-1a19c31c.png",
       "source": "https://play.google.com/store/apps/details?id=com.supercell.clashofclans&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:38.803Z"
+      "updated": "2026-12-14T20:52:34.001Z"
     },
     "com.supercell.clashroyale": {
       "name": "Clash Royale",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.supercell.clashroyale-1e1afbf8.png",
       "source": "https://play.google.com/store/apps/details?id=com.supercell.clashroyale&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:38.982Z"
+      "updated": "2026-12-14T20:52:34.248Z"
     },
     "com.supercell.hayday": {
       "name": "Hay Day",
-      "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.supercell.hayday-ef08fbbe.png",
+      "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.supercell.hayday-f53fb556.png",
       "source": "https://play.google.com/store/apps/details?id=com.supercell.hayday&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:44.335Z"
+      "updated": "2026-12-14T20:52:41.948Z"
     },
     "com.taobao.taobao": {
       "name": "Taobao",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.taobao.taobao-e9259ad9.png",
       "source": "https://play.google.com/store/apps/details?id=com.taobao.taobao&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:57.130Z"
+      "updated": "2026-12-14T20:53:30.715Z"
     },
     "com.tencent.ig": {
       "name": "PUBG MOBILE",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.tencent.ig-5ac55540.png",
       "source": "https://play.google.com/store/apps/details?id=com.tencent.ig&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:36.856Z"
+      "updated": "2026-12-14T20:52:26.231Z"
     },
     "com.tencent.iglite": {
       "name": "PUBG MOBILE LITE",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.tencent.iglite-e7c21ff7.png",
       "source": "https://play.google.com/store/apps/details?id=com.tencent.iglite&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:43.252Z"
+      "updated": "2026-12-14T20:52:40.938Z"
     },
     "com.tencent.mm": {
       "name": "WeChat",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.tencent.mm-7781a2f6.png",
       "source": "https://play.google.com/store/apps/details?id=com.tencent.mm&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:55.945Z"
+      "updated": "2026-12-14T20:53:28.360Z"
     },
     "com.tgc.sky.android": {
       "name": "Sky: Children of the Light",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.tgc.sky.android-f625e12a.png",
       "source": "https://play.google.com/store/apps/details?id=com.tgc.sky.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:41.235Z"
+      "updated": "2026-12-14T20:52:37.481Z"
     },
     "com.todoist": {
       "name": "Todoist: To Do List & Calendar",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.todoist-b804380f.png",
       "source": "https://play.google.com/store/apps/details?id=com.todoist&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:59.842Z"
+      "updated": "2026-12-14T20:53:33.586Z"
     },
     "com.trello": {
       "name": "Trello: Daily Task Tracker",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.trello-eea72771.png",
       "source": "https://play.google.com/store/apps/details?id=com.trello&hl=en&gl=US",
-      "updated": "2026-12-07T15:20:00.151Z"
+      "updated": "2026-12-14T20:53:33.745Z"
     },
     "com.twitter.android": {
       "name": "X",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.twitter.android-6acb6d70.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.twitter.android&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:49.999Z"
+      "updated": "2026-12-14T20:53:03.376Z"
     },
     "com.ubercab": {
       "name": "Uber: Rides, eats, hotels",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.ubercab-b14122bb.png",
       "source": "https://play.google.com/store/apps/details?id=com.ubercab&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:58.046Z"
+      "updated": "2026-12-14T20:53:31.898Z"
     },
     "com.viber.voip": {
       "name": "Rakuten Viber Messenger",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.viber.voip-cb1f230c.jpg",
       "source": "https://play.google.com/store/apps/details?id=com.viber.voip&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:53.784Z"
+      "updated": "2026-12-14T20:53:22.951Z"
     },
     "com.vng.pubgmobile": {
       "name": "PUBG Mobile VN",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.vng.pubgmobile-86dbcdb0.png",
       "source": "https://play.google.com/store/apps/details?id=com.vng.pubgmobile&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:37.600Z"
+      "updated": "2026-12-14T20:52:31.048Z"
     },
     "com.wbd.stream": {
       "name": "HBO Max: Stream TV & Movies",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.wbd.stream-eccb9451.png",
       "source": "https://play.google.com/store/apps/details?id=com.wbd.stream&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:51.109Z"
+      "updated": "2026-12-14T20:53:04.815Z"
     },
     "com.whatsapp": {
       "name": "WhatsApp",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.whatsapp-b29a53a5.png",
       "source": "https://play.google.com/store/apps/details?id=com.whatsapp&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:49.373Z"
+      "updated": "2026-12-14T20:52:56.017Z"
     },
     "com.zhiliaoapp.musically": {
       "name": "TikTok - Videos, Shop & LIVE",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.zhiliaoapp.musically-f1460d10.png",
       "source": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:50.223Z"
+      "updated": "2026-12-14T20:53:03.604Z"
     },
     "jp.konami.pesam": {
       "name": "eFootball™",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/jp.konami.pesam-dcf14649.png",
       "source": "https://play.google.com/store/apps/details?id=jp.konami.pesam&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:40.072Z"
+      "updated": "2026-12-14T20:52:35.772Z"
     },
     "org.mozilla.firefox": {
       "name": "Firefox Fast & Private Browser",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/org.mozilla.firefox-f8a1c9c8.png",
       "source": "https://play.google.com/store/apps/details?id=org.mozilla.firefox&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:54.224Z"
+      "updated": "2026-12-14T20:53:23.473Z"
     },
     "org.telegram.messenger": {
       "name": "Telegram",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/org.telegram.messenger-85d76dab.png",
       "source": "https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:53.552Z"
+      "updated": "2026-12-14T20:53:22.661Z"
     },
     "org.thoughtcrime.securesms": {
       "name": "Signal Private Messenger",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/org.thoughtcrime.securesms-fff6cc41.png",
       "source": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:56.091Z"
+      "updated": "2026-12-14T20:53:28.542Z"
     },
     "us.zoom.videomeetings": {
       "name": "Zoom Workplace",
       "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/us.zoom.videomeetings-c9f8b6a5.png",
       "source": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings&hl=en&gl=US",
-      "updated": "2026-12-07T15:19:53.054Z"
+      "updated": "2026-12-14T20:53:14.770Z"
     }
   }
 }
