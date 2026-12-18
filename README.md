@@ -1,11 +1,11 @@
 # GameSpace RPC icons
 
-Icon manifest for GameSpace's Discord Rich Presence.
+Icon manifest for ASCP GameSpace’s Discord Rich Presence. The icon catalog and resolver originated in Edith AOSP.
 
 GameSpace fetches:
 
 ```text
-https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/index.json
+https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/index.json
 ```
 
 and uses the `icon` URL as the Rich Presence `large_image`. Discord fetches the
@@ -20,7 +20,7 @@ image directly; nothing is uploaded to the Discord Developer Portal.
   "games": {
     "com.miHoYo.GenshinImpact": {
       "name": "Genshin Impact",
-      "icon": "https://cdn.jsdelivr.net/gh/Edith-AOSP/gamespace-rpc-icons@main/icons/com.miHoYo.GenshinImpact-0123abcd.png",
+      "icon": "https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/icons/com.miHoYo.GenshinImpact-0123abcd.png",
       "source": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=en&gl=US",
       "updated": "2026-10-29T00:00:00Z"
     }

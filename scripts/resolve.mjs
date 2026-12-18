@@ -17,19 +17,13 @@ const ICONS_DIR = path.join(ROOT, "icons");
 const GAMES_FILE = path.join(ROOT, "games.json");
 const OVERRIDES_FILE = path.join(ROOT, "overrides.json");
 const INDEX_FILE = path.join(ROOT, "index.json");
-const REPO = "Edith-AOSP/gamespace-rpc-icons";
+const REPO = process.env.GITHUB_REPOSITORY || "kenway214/gamespace-rpc-icons";
 const BRANCH = "main";
 const ICON_SIZE = "w512-h512";
-const MAX_PARALLEL = 3;
-const REQUEST_DELAY_MS = 250;
 
 const UA =
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 " +
     "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36";
-
-function sleep(ms) {
-    return new Promise((resolve) => setTimeout(resolve, ms));
-}
 
 function decodeHtml(value) {
     return value
@@ -176,21 +170,9 @@ async function readJson(file, fallback) {
     }
 }
 
-async function mapLimit(items, limit, fn) {
-    const results = new Array(items.length);
-    let next = 0;
-    async function worker() {
-        while (true) {
-            const index = next++;
-            if (index >= items.length) return;
-            results[index] = await fn(items[index], index);
-            await sleep(REQUEST_DELAY_MS);
-        }
-    }
-    await Promise.all(
-        Array.from({ length: Math.min(limit, items.length) }, () => worker())
-    );
-    return results;
+function updatedEntry(old, name, icon, source) {
+    const unchanged = old?.name === name && old.icon === icon && old.source === source;
+    return { name, icon, source, updated: unchanged ? old.updated : new Date().toISOString() };
 }
 
 async function main() {
@@ -211,14 +193,11 @@ async function main() {
         }
         const pkg = game.package;
         const override = overrides[pkg];
+        const old = previousGames[pkg];
 
         if (override && typeof override.icon === "string") {
-            entries.set(pkg, {
-                name: override.name || game.name || pkg,
-                icon: override.icon,
-                source: override.source || "override",
-                updated: new Date().toISOString(),
-            });
+            entries.set(pkg, updatedEntry(old, override.name || game.name || pkg,
+                override.icon, override.source || "override"));
             continue;
         }
 
@@ -226,15 +205,9 @@ async function main() {
             const resolved = await resolvePlay(pkg, override?.name || game.name);
             const mirrored = await mirrorIcon(pkg, resolved.icon);
             usedFiles.add(mirrored.filename);
-            entries.set(pkg, {
-                name: resolved.name,
-                icon: mirrored.url,
-                source: resolved.source,
-                updated: new Date().toISOString(),
-            });
+            entries.set(pkg, updatedEntry(old, resolved.name, mirrored.url, resolved.source));
             console.log(`ok   ${pkg} -> ${resolved.name}`);
         } catch (error) {
-            const old = previousGames[pkg];
             if (old) {
                 entries.set(pkg, old);
                 if (old.icon) {
@@ -253,13 +226,10 @@ async function main() {
         gamesObject[pkg] = entries.get(pkg);
     }
 
-    const index = {
-        schema: 1,
-        updated: new Date().toISOString(),
-        games: gamesObject,
-    };
-
-    await fs.writeFile(INDEX_FILE, `${JSON.stringify(index, null, 2)}\n`);
+    if (previous.schema !== 1 || JSON.stringify(gamesObject) !== JSON.stringify(previousGames)) {
+        const index = { schema: 1, updated: new Date().toISOString(), games: gamesObject };
+        await fs.writeFile(INDEX_FILE, `${JSON.stringify(index, null, 2)}\n`);
+    }
 
     // Remove mirrored files that are no longer referenced.
     try {
