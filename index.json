@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T20:53:34.263Z",
+  "updated": "2026-12-21T11:45:16.114Z",
   "games": {
     "com.HoYoverse.Nap": {
       "name": "Zenless Zone Zero",
@@ -94,9 +94,9 @@
     },
     "com.axlebolt.standoff2": {
       "name": "Standoff 2",
-      "icon": "https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/icons/com.axlebolt.standoff2-d166e3bb.png",
+      "icon": "https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/icons/com.axlebolt.standoff2-ae9903a2.png",
       "source": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2&hl=en&gl=US",
-      "updated": "2026-12-14T20:52:36.579Z"
+      "updated": "2026-12-21T11:44:55.152Z"
     },
     "com.bandainamcoent.dblegends_ww": {
       "name": "DRAGON BALL LEGENDS",
@@ -153,16 +153,16 @@
       "updated": "2026-12-14T20:53:32.912Z"
     },
     "com.dts.freefiremax": {
-      "name": "Free Fire MAX: Storm Arena",
-      "icon": "https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/icons/com.dts.freefiremax-ea0807f0.png",
+      "name": "Free Fire MAX",
+      "icon": "https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/icons/com.dts.freefiremax-e1533828.png",
       "source": "https://play.google.com/store/apps/details?id=com.dts.freefiremax&hl=en&gl=US",
-      "updated": "2026-12-14T20:52:32.392Z"
+      "updated": "2026-12-21T11:44:52.753Z"
     },
     "com.dts.freefireth": {
-      "name": "Free Fire: Storm Arena",
-      "icon": "https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/icons/com.dts.freefireth-549ccfab.png",
+      "name": "Free Fire: Winterlands",
+      "icon": "https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/icons/com.dts.freefireth-751330a9.png",
       "source": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en&gl=US",
-      "updated": "2026-12-14T20:52:32.178Z"
+      "updated": "2026-12-21T11:44:52.540Z"
     },
     "com.duolingo": {
       "name": "Duolingo: Learn Languages",
@@ -358,9 +358,9 @@
     },
     "com.kurogame.gplay.punishing.grayraven.en": {
       "name": "Punishing: Gray Raven",
-      "icon": "https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/icons/com.kurogame.gplay.punishing.grayraven.en-239ddf93.png",
+      "icon": "https://cdn.jsdelivr.net/gh/kenway214/gamespace-rpc-icons@main/icons/com.kurogame.gplay.punishing.grayraven.en-a514a1e8.png",
       "source": "https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en&hl=en&gl=US",
-      "updated": "2026-12-14T20:52:40.278Z"
+      "updated": "2026-12-21T11:44:57.651Z"
     },
     "com.kurogame.wutheringwaves.global": {
       "name": "Wuthering Waves",
